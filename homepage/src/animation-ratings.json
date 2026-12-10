@@ -1,345 +1,423 @@
 [
   {
     "title": "攻壳机动队 S.A.C.",
+    "titleEn": "Ghost in the Shell: Stand Alone Complex",
     "edition": "两部 TV 系列 · 2002 / 2004",
+    "editionEn": "Both TV seasons · 2002 / 2004",
     "score": 9.5,
     "cover": "sac-2nd-gig.jpg",
     "source": "https://www.production-ig.co.jp/works/ghost-in-the-shell-sac-2nd-gig/index.html"
   },
   {
     "title": "星际牛仔",
+    "titleEn": "Cowboy Bebop",
     "score": 9.5,
     "cover": "bebop.jpg",
     "source": "https://en.wikipedia.org/wiki/Cowboy_Bebop"
   },
   {
     "title": "机动警察 剧场版 2",
+    "titleEn": "Patlabor 2: The Movie",
     "score": 9.5,
     "cover": "patlabor2-theatrical.jpg",
     "source": "https://en.wikipedia.org/wiki/Patlabor_2:_The_Movie"
   },
   {
     "title": "攻壳机动队",
+    "titleEn": "Ghost in the Shell",
     "edition": "1995 剧场版",
+    "editionEn": "1995 film",
     "score": 9.5,
     "cover": "ghost-1995.jpg",
     "source": "https://myanimelist.net/anime/43"
   },
   {
     "title": "攻壳机动队 2：无罪",
+    "titleEn": "Ghost in the Shell 2: Innocence",
     "edition": "2004 剧场版",
+    "editionEn": "2004 film",
     "score": 9.5,
     "cover": "innocence.jpg",
     "source": "https://myanimelist.net/anime/468"
   },
   {
     "title": "千年女优",
+    "titleEn": "Millennium Actress",
     "score": 9.5,
     "cover": "millennium-actress.jpg",
     "source": "https://myanimelist.net/anime/1033"
   },
   {
     "title": "钢之炼金术师",
+    "titleEn": "Fullmetal Alchemist",
     "edition": "2003 版 / FA 版",
+    "editionEn": "2003 series / Brotherhood",
     "score": 9,
     "cover": "alchemist.jpg",
     "source": "https://www.aniplex.co.jp/lineup/hagaren/"
   },
   {
     "title": "葬送的芙利莲",
+    "titleEn": "Frieren: Beyond Journey’s End",
     "edition": "第一季",
+    "editionEn": "Season 1",
     "score": 9,
     "cover": "frieren.jpg",
     "source": "https://myanimelist.net/anime/52991"
   },
   {
     "title": "回转企鹅罐",
+    "titleEn": "Penguindrum",
     "score": 9,
     "cover": "penguindrum.jpg",
     "source": "https://en.wikipedia.org/wiki/Penguindrum"
   },
   {
     "title": "鲁邦三世系列",
+    "titleEn": "Lupin the Third",
+    "editionEn": "Series",
     "score": 9,
     "cover": "lupin.jpg",
     "source": "https://myanimelist.net/anime/1412"
   },
   {
     "title": "罗小黑战记系列",
+    "titleEn": "The Legend of Luo Xiaohei",
+    "editionEn": "Series",
     "score": 9,
     "cover": "luoxiaohei.png",
     "source": "https://anilist.co/anime/102663/Luo-Xiaohei-Zhan-Ji/"
   },
   {
     "title": "机动警察 TV",
+    "titleEn": "Patlabor: The TV Series",
     "score": 9,
     "cover": "patlabor-tv.jpg",
     "source": "https://myanimelist.net/anime/324"
   },
   {
     "title": "红辣椒",
+    "titleEn": "Paprika",
     "score": 9,
     "cover": "paprika.jpg",
     "source": "https://myanimelist.net/anime/1943"
   },
   {
     "title": "未麻的部屋",
+    "titleEn": "Perfect Blue",
     "score": 9,
     "cover": "perfect-blue.jpg",
     "source": "https://myanimelist.net/anime/437"
   },
   {
     "title": "四叠半神话大系",
+    "titleEn": "The Tatami Galaxy",
     "score": 9,
     "cover": "tatami-galaxy.jpg",
     "source": "https://myanimelist.net/anime/7785"
   },
   {
     "title": "春宵苦短，少女前进吧！",
+    "titleEn": "Night Is Short, Walk on Girl",
     "score": 9,
     "cover": "night-is-short.jpg",
     "source": "https://myanimelist.net/anime/34537"
   },
   {
     "title": "漂流少年",
+    "titleEn": "Sonny Boy",
     "score": 9,
     "cover": "sonny-boy.jpg",
     "source": "https://myanimelist.net/anime/48849"
   },
   {
     "title": "凉宫春日的忧郁",
+    "titleEn": "The Melancholy of Haruhi Suzumiya",
     "score": 8.5,
     "cover": "haruhi.jpg",
     "source": "https://myanimelist.net/anime/849"
   },
   {
     "title": "凉宫春日的消失",
+    "titleEn": "The Disappearance of Haruhi Suzumiya",
     "score": 8.5,
     "cover": "disappearance.jpg",
     "source": "https://myanimelist.net/anime/7311"
   },
   {
     "title": "命运石之门",
+    "titleEn": "Steins;Gate",
     "score": 8.5,
     "cover": "steins.jpg",
     "source": "https://myanimelist.net/anime/9253"
   },
   {
     "title": "孤独摇滚！",
+    "titleEn": "Bocchi the Rock!",
     "score": 8.5,
     "cover": "bocchi.jpg",
     "source": "https://myanimelist.net/anime/47917"
   },
   {
     "title": "空中杀手",
+    "titleEn": "The Sky Crawlers",
     "score": 8.5,
     "cover": "sky-crawlers.jpg",
     "source": "https://myanimelist.net/anime/3089"
   },
   {
     "title": "玲音 lain",
+    "titleEn": "Serial Experiments Lain",
     "score": 8.5,
     "cover": "lain.jpg",
     "source": "https://myanimelist.net/anime/339"
   },
   {
     "title": "混沌武士",
+    "titleEn": "Samurai Champloo",
     "score": 8.5,
     "cover": "champloo.jpg",
     "source": "https://myanimelist.net/anime/205"
   },
   {
     "title": "阿基拉",
+    "titleEn": "Akira",
     "score": 8.5,
     "cover": "akira.jpg",
     "source": "https://myanimelist.net/anime/47"
   },
   {
     "title": "机动警察 剧场版 1",
+    "titleEn": "Patlabor: The Movie",
     "score": 8.5,
     "cover": "patlabor1.jpg",
     "source": "https://myanimelist.net/anime/1095"
   },
   {
     "title": "浪客剑心 追忆篇",
+    "titleEn": "Samurai X: Trust & Betrayal",
     "score": 8.5,
     "cover": "kenshin-trust-betrayal.jpg",
     "source": "https://myanimelist.net/anime/44"
   },
   {
     "title": "汉化日记系列",
+    "titleEn": "God Troubles Me",
+    "editionEn": "Series",
     "score": 8.5,
     "cover": "hanhua-riji.jpg",
     "source": "https://myanimelist.net/anime/39676"
   },
   {
     "title": "乒乓",
+    "titleEn": "Ping Pong the Animation",
     "score": 8.5,
     "cover": "ping-pong.jpg",
     "source": "https://myanimelist.net/anime/22135"
   },
   {
     "title": "攻壳机动队",
+    "titleEn": "The Ghost in the Shell",
     "edition": "2026 TV 版",
+    "editionEn": "2026 TV series",
     "score": 8.5,
     "cover": "gits-2026.jpg",
     "source": "https://myanimelist.net/anime/58929"
   },
   {
     "title": "穹庐下的魔女",
+    "titleEn": "Jaadugar: A Witch in Mongolia",
     "score": 8,
     "cover": "witch.jpg",
     "source": "https://myanimelist.net/anime/61483"
   },
   {
     "title": "新世纪福音战士 EVA",
+    "titleEn": "Neon Genesis Evangelion",
     "score": 8,
     "cover": "eva.jpg",
     "source": "https://myanimelist.net/anime/30"
   },
   {
     "title": "86－不存在的战区－",
+    "titleEn": "86 Eighty-Six",
     "score": 8,
     "cover": "eightySix.jpg",
     "source": "https://myanimelist.net/anime/41457"
   },
   {
     "title": "夏日重现",
+    "titleEn": "Summer Time Rendering",
     "score": 8,
     "cover": "summer.jpg",
     "source": "https://myanimelist.net/anime/47194"
   },
   {
     "title": "利兹与青鸟",
+    "titleEn": "Liz and the Blue Bird",
     "score": 8,
     "cover": "liz.jpg",
     "source": "https://myanimelist.net/anime/35677"
   },
   {
     "title": "Girls Band Cry",
+    "titleEn": "Girls Band Cry",
     "score": 8,
     "cover": "gbc.jpg",
     "source": "https://myanimelist.net/anime/55102"
   },
   {
     "title": "星际牛仔：天国门扉",
+    "titleEn": "Cowboy Bebop: The Movie",
     "edition": "剧场版",
+    "editionEn": "Film",
     "score": 8,
     "cover": "bebop-film.jpg",
     "source": "https://myanimelist.net/anime/5"
   },
   {
     "title": "蒸汽男孩",
+    "titleEn": "Steamboy",
     "score": 8,
     "cover": "steamboy.jpg",
     "source": "https://myanimelist.net/anime/565"
   },
   {
     "title": "电锯人",
+    "titleEn": "Chainsaw Man",
     "edition": "TV 版",
+    "editionEn": "TV series",
     "score": 8,
     "cover": "chainsaw.jpg",
     "source": "https://myanimelist.net/anime/44511"
   },
   {
     "title": "电锯人：蕾赛篇",
+    "titleEn": "Chainsaw Man – The Movie: Reze Arc",
     "edition": "剧场版",
+    "editionEn": "Film",
     "score": 8,
     "cover": "reze.jpg",
     "source": "https://myanimelist.net/anime/57555"
   },
   {
     "title": "东京教父",
+    "titleEn": "Tokyo Godfathers",
     "score": 8,
     "cover": "tokyo-godfathers.jpg",
     "source": "https://myanimelist.net/anime/759"
   },
   {
     "title": "刺客伍六七",
+    "titleEn": "Scissor Seven",
     "edition": "第一季",
+    "editionEn": "Season 1",
     "score": 8,
     "cover": "scissor-seven-s1.jpg",
     "source": "https://myanimelist.net/anime/38409"
   },
   {
     "title": "伍六七之最强发型师",
+    "titleEn": "Scissor Seven",
     "edition": "第二季",
+    "editionEn": "Season 2",
     "score": 8,
     "cover": "scissor-seven-s2.jpg",
     "source": "https://myanimelist.net/anime/40784"
   },
   {
     "title": "地狱乐",
+    "titleEn": "Hell’s Paradise",
     "edition": "第一季",
+    "editionEn": "Season 1",
     "score": 8,
     "cover": "hells-paradise-s1.jpg",
     "source": "https://myanimelist.net/anime/46569"
   },
   {
     "title": "回忆三部曲",
+    "titleEn": "Memories",
     "score": 8,
     "cover": "memories.jpg",
     "source": "https://myanimelist.net/anime/1462"
   },
   {
     "title": "赛博朋克：边缘行者",
+    "titleEn": "Cyberpunk: Edgerunners",
     "edition": "第一季",
+    "editionEn": "Season 1",
     "score": 8,
     "cover": "edgerunners.jpg",
     "source": "https://myanimelist.net/anime/42310"
   },
   {
     "title": "冰海战记",
+    "titleEn": "Vinland Saga",
     "edition": "第一季",
+    "editionEn": "Season 1",
     "score": 8,
     "cover": "vinland-s1.jpg",
     "source": "https://myanimelist.net/anime/37521"
   },
   {
     "title": "攻壳机动队",
+    "titleEn": "Ghost in the Shell",
     "edition": "Solid State Society",
+    "editionEn": "Solid State Society",
     "score": 8,
     "cover": "solid-state-society.jpg",
     "source": "https://myanimelist.net/anime/1566"
   },
   {
     "title": "葬送的芙利莲",
+    "titleEn": "Frieren: Beyond Journey’s End",
     "edition": "第二季",
+    "editionEn": "Season 2",
     "score": 7.5,
     "cover": "frieren-s2.jpg",
     "source": "https://myanimelist.net/anime/59978"
   },
   {
     "title": "伍六七之玄武国篇",
+    "titleEn": "Scissor Seven",
     "edition": "第三季",
+    "editionEn": "Season 3",
     "score": 7,
     "cover": "scissor-seven-s3.jpg",
     "source": "https://myanimelist.net/anime/45556"
   },
   {
     "title": "地狱乐",
+    "titleEn": "Hell’s Paradise",
     "edition": "第二季",
+    "editionEn": "Season 2",
     "score": 7,
     "cover": "hells-paradise-s2.jpg",
     "source": "https://myanimelist.net/anime/55825"
   },
   {
     "title": "机动警察 剧场版 3",
+    "titleEn": "Patlabor the Movie 3",
     "edition": "WXIII",
+    "editionEn": "WXIII",
     "score": 6,
     "cover": "patlabor3.jpg",
     "source": "https://myanimelist.net/anime/1290"
   },
   {
     "title": "伍六七之暗影宿命",
+    "titleEn": "Scissor Seven",
     "edition": "第四季",
+    "editionEn": "Season 4",
     "score": 6,
     "cover": "scissor-seven-s4.jpg",
     "source": "https://myanimelist.net/anime/54029"
   },
   {
     "title": "伍六七之记忆碎片",
+    "titleEn": "Scissor Seven",
     "edition": "第五季",
+    "editionEn": "Season 5",
     "score": 6,
     "cover": "scissor-seven-s5.jpg",
     "source": "https://myanimelist.net/anime/59150"

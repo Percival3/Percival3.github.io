@@ -27,6 +27,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .skip:focus { top: 6px; }
 .masthead, .colophon, .page-footer { display: flex; justify-content: space-between; align-items: center; }
 .masthead { position: sticky; top: 0; z-index: 5; min-height: 62px; padding: 0 5.5%; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.masthead nav { margin-left: auto; }
+.languages { display: flex; align-items: center; margin-left: clamp(12px, 2vw, 30px); font: 12px/1 Georgia, serif; }
+.languages button { padding: 0 5px; min-height: 34px; border: 0; background: transparent; }
+.languages button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
+.languages span { opacity: .55; }
+.screen-reader-only { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .imprint { display: flex; align-items: center; gap: 13px; }
 .imprint b, .page-footer i { font: italic 600 32px/.9 var(--serif); letter-spacing: -.09em; }
 nav { display: flex; gap: clamp(16px, 2.7vw, 48px); }
@@ -121,5 +127,20 @@ dialog article > img { display: block; width: 100%; max-height: 38svh; object-fi
   .editorial h2 { font-size: 30px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:lang(en) .tags span { letter-spacing: .03em; }
+html[lang="en"] .small-intro, html[lang="en"] .cover-link { letter-spacing: .035em; }
+html[lang="en"] .note-link, html[lang="en"] .about p, html[lang="en"] .essay,
+html[lang="en"] .catalog button, html[lang="en"] .dialog-copy p { font-family: Georgia, serif; }
+@media (max-width: 540px) {
+  html { scroll-padding-top: 77px; }
+  .masthead { display: grid; grid-template-columns: 1fr auto; padding-top: 5px; }
+  .masthead nav { grid-row: 2; grid-column: 1 / -1; width: 100%; justify-content: space-between; }
+  .masthead nav a { height: 34px; }
+  .masthead nav a[aria-current]::after { bottom: 4px; }
+  .languages { grid-column: 2; grid-row: 1; }
+  html[lang="en"] .credits { flex-wrap: wrap; gap: 8px 12px; }
+  html[lang="en"] .catalog button { flex-wrap: wrap; }
+  html[lang="en"] .catalog .medium { width: 100%; }
+}
 
 

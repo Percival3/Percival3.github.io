@@ -4,6 +4,8 @@ Use Percival as the site name, without a subtitle. Label the essay section ÊùÇË∞
 
 Style the homepage essay directory link as an article row with a visible ellipsis and arrow. Use the same Chinese serif typography and cobalt ink for the About introduction and essay links.
 
+Default to Chinese on first visit and remember the reader's Chinese or English selection across pages. Localize the editorial text, controls, accessible names, and chart captions. Preserve the masthead, poster lettering and original cover artwork. Generate both languages and screen sizes of the anime chart from the same ratings list.
+
 Run the local server yourself and open the preview in the browser available to this environment. Do not give the user server-start instructions when you can run it.
 
 Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable prototype-specific design feedback, preferences, or decisions, record them in `AGENTS.md`.

@@ -1,13 +1,30 @@
 import { readFileSync } from "node:fs";
 
+import { chartFile, ratingCaption } from "../src/rating-caption.js";
+
 const src = new URL("../src/", import.meta.url);
-const layouts = [
-  { assetName: "art/animation-ratings.svg", columns: 6, scoreWidth: 49 },
-  { assetName: "art/animation-ratings-mobile.svg", columns: 3, scoreWidth: 36 }
-];
+const layouts = ["zh", "en"].flatMap(language => [false, true].map(mobile => ({
+  language, assetName: "art/" + chartFile(language, mobile),
+  columns: mobile ? 3 : 6, scoreWidth: mobile ? 36 : 49
+})));
 const xml = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
-function drawChart({ columns, scoreWidth }) {
+// Wrap at word boundaries. A conservative width keeps serif fallback fonts within each poster.
+function wrapEnglish(text, size) {
+  const lines = [];
+  let line = "";
+  for (const word of text.split(/\s+/)) {
+    const next = line ? line + " " + word : word;
+    if (line && next.length * size * 0.54 > 116) {
+      lines.push(line);
+      line = word;
+    } else line = next;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+function drawChart({ columns, scoreWidth, language }) {
   const items = JSON.parse(readFileSync(new URL("animation-ratings.json", src), "utf8"));
   const groups = new Map();
   for (const item of items) {
@@ -15,7 +32,14 @@ function drawChart({ columns, scoreWidth }) {
       throw new Error(`Invalid score for ${item.title}`);
     }
     if (!groups.has(item.score)) groups.set(item.score, []);
-    groups.get(item.score).push(item);
+    const { title, edition } = ratingCaption(item, language);
+    const lines = (language === "en" ? wrapEnglish(title, 13) : [title])
+      .map(text => ({ text, size: 13 }));
+    if (edition) {
+      const detail = language === "en" ? wrapEnglish(edition, 11) : [edition];
+      lines.push(...detail.map(text => ({ text, size: 11 })));
+    }
+    groups.get(item.score).push({ ...item, title, lines });
   }
 
   const posterWidth = 116;
@@ -32,7 +56,7 @@ function drawChart({ columns, scoreWidth }) {
     const rows = Math.ceil(group.length / columns);
     const rowHeights = Array.from({ length: rows }, (_, row) => {
       const rowItems = group.slice(row * columns, (row + 1) * columns);
-      return posterHeight + 19 + (rowItems.some(item => item.edition) ? 15 : 0);
+      return posterHeight + 19 + 15 * (Math.max(...rowItems.map(item => item.lines.length)) - 1);
     });
     const height = rowHeights.reduce((sum, h) => sum + h, 0) + (rows - 1) * gap + 2 * inset;
     parts.push(`<path d="M0 ${y}H${width} M${scoreWidth} ${y}v${height}" stroke="#b4bed4"/>`);
@@ -49,17 +73,16 @@ function drawChart({ columns, scoreWidth }) {
       parts.push(`<image x="${x}" y="${top}" width="${posterWidth}" height="${posterHeight}" preserveAspectRatio="xMidYMax meet" xlink:href="data:image/${type};base64,${bytes.toString("base64")}"><title>${xml(item.title)}</title></image>`);
       const center = x + posterWidth / 2;
       const baseline = top + posterHeight + 15;
-      const titleWidth = Array.from(item.title).reduce((w, char) => w + (char.charCodeAt(0) < 128 ? 7 : 13), 0);
-      const fit = titleWidth > posterWidth ? ` textLength="${posterWidth}" lengthAdjust="spacingAndGlyphs"` : "";
-      parts.push(`<text x="${center}" y="${baseline}" text-anchor="middle" font-size="13"${fit}>${xml(item.title)}</text>`);
-      if (item.edition) {
-        parts.push(`<text x="${center}" y="${baseline + 15}" text-anchor="middle" font-size="11">${xml(item.edition)}</text>`);
-      }
+      item.lines.forEach(({ text, size }, lineIndex) => {
+        const estimated = Array.from(text).reduce((sum, c) => sum + (c.charCodeAt(0) < 128 ? size * 0.54 : size), 0);
+        const fit = estimated > posterWidth ? ` textLength="${posterWidth}" lengthAdjust="spacingAndGlyphs"` : "";
+        parts.push(`<text x="${center}" y="${baseline + lineIndex * 15}" text-anchor="middle" font-size="${size}"${fit}>${xml(text)}</text>`);
+      });
     });
     y += height;
   }
   parts.push(`<path d="M0 ${y}H${width}" stroke="#b4bed4"/>`);
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${width}" height="${y + 1}" viewBox="0 0 ${width} ${y + 1}"><title>动画推荐评分图</title><rect width="100%" height="100%" fill="#ececec"/><g font-family="Songti SC,SimSun,serif" fill="#0829b5">${parts.join("")}</g></svg>`;
+  return `<svg xml:lang="${language === "en" ? "en" : "zh-CN"}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${width}" height="${y + 1}" viewBox="0 0 ${width} ${y + 1}"><title>${language === "en" ? "Anime ratings chart" : "动画推荐评分图"}</title><rect width="100%" height="100%" fill="#ececec"/><g font-family="${language === "en" ? "Georgia,serif" : "Songti SC,SimSun,serif"}" fill="#0829b5">${parts.join("")}</g></svg>`;
 }
 
 export function animationChart() {
