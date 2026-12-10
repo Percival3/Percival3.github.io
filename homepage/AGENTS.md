@@ -8,6 +8,16 @@ Default to Chinese on first visit and remember the reader's Chinese or English s
 
 Run the local server yourself and open the preview in the browser available to this environment. Do not give the user server-start instructions when you can run it.
 
+Set the Latin cover title on two lines, “COGITO” and “ERGO SUM”. Use “WHAT FOLLOWS” across the artwork in both languages.
+
+Set the closure of the union of Vₙ (n = 1 to infinity) in the left cover margin and Φ in the right margin, as independent symbols in both languages.
+
+Use a single clickable ↘ inside the cover and keep the written navigation below it. Open the works section directly with the artwork.
+
+Use “序” / “Prologue” for the Fig. 01 caption independently of the featured artwork. The cover links directly to /works, where the carousel and list of works form the directory.
+
+Give each work one cover image. Build the carousel and directory from the same works list. Each image and its directory title link to that work’s /works/:id page. Swiping changes the displayed work.
+
 Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable prototype-specific design feedback, preferences, or decisions, record them in `AGENTS.md`.
 
 When implementing from a selected generated mock, treat that image as the source of truth for layout, component anatomy, density, spacing, color, typography, visible content, and hierarchy.
