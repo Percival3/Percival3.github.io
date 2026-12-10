@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 
 import { chartFile, ratingCaption } from "../src/rating-caption.js";
 
-const src = new URL("../src/", import.meta.url);
+const animationFolder = new URL("../content/notes/animation/", import.meta.url);
 const layouts = ["zh", "en"].flatMap(language => [false, true].map(mobile => ({
   language, assetName: "art/" + chartFile(language, mobile),
   columns: mobile ? 3 : 6, scoreWidth: mobile ? 36 : 49
@@ -25,7 +25,7 @@ function wrapEnglish(text, size) {
 }
 
 function drawChart({ columns, scoreWidth, language }) {
-  const items = JSON.parse(readFileSync(new URL("animation-ratings.json", src), "utf8"));
+  const items = JSON.parse(readFileSync(new URL("ratings.json", animationFolder), "utf8"));
   const groups = new Map();
   for (const item of items) {
     if (item.score !== null && item.score !== "9+" && !Number.isFinite(item.score)) {
@@ -63,7 +63,7 @@ function drawChart({ columns, scoreWidth, language }) {
     parts.push(`<text x="${scoreWidth / 2}" y="${y + inset + 18}" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#0829b5">${score ?? "—"}</text>`);
     let top = y + inset;
     group.forEach((item, index) => {
-      const cover = new URL("covers/" + encodeURIComponent(item.cover), src);
+      const cover = new URL("covers/" + encodeURIComponent(item.cover), animationFolder);
       const bytes = readFileSync(cover);
       const type = { jpg: "jpeg", jpeg: "jpeg", webp: "webp", png: "png" }[item.cover.split(".").pop().toLowerCase()];
       if (!type) throw new Error(`Unsupported cover format: ${item.cover}`);

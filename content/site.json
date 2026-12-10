@@ -1,0 +1,86 @@
+{
+  "name": "Percival",
+  "title": [
+    "COGITO",
+    "ERGO SUM"
+  ],
+  "collection": "WHAT FOLLOWS",
+  "zh": {
+    "prologue": "序",
+    "workIndex": "作品目录",
+    "sections": {
+      "cover": "封面",
+      "works": "作品",
+      "notes": "杂谈",
+      "about": "关于"
+    },
+    "nav": "主导航",
+    "language": "语言",
+    "turn": "翻至作品页",
+    "knowledgeSymbol": "认识空间 Vₙ 从 n 等于一到无穷的并集的闭包",
+    "phenomenaSymbol": "大写 Phi，现象空间",
+    "directory": "杂谈目录",
+    "browse": "查看杂谈目录",
+    "skip": "跳至作品",
+    "back": "回到封面",
+    "missing": "页面未找到",
+    "collageAlt": "穿出倾斜画框的胜利女神雕像，四周环绕黑色圆盘与飞鸟",
+    "chart": "动画推荐评分图",
+    "gallery": "作品图集",
+    "prevImage": "上一张图",
+    "nextImage": "下一张图",
+    "rating": "评分",
+    "anime": "动画",
+    "unrated": "待评分",
+    "ninePlus": "9 分及以上",
+    "intro": [
+      "头顶的星空。",
+      "心中的律令。"
+    ],
+    "labels": [
+      "蓝色时期",
+      "杂谈"
+    ],
+    "about": "我是 Percival，这个网站的作者。我在这里整理作品，也写些关于图像和日常生活的杂谈。",
+    "relatedNotes": "相关杂谈"
+  },
+  "en": {
+    "prologue": "Prologue",
+    "workIndex": "Works index",
+    "sections": {
+      "cover": "Cover",
+      "works": "Works",
+      "notes": "Essays",
+      "about": "About"
+    },
+    "nav": "Main navigation",
+    "language": "Language",
+    "turn": "Turn to the works",
+    "knowledgeSymbol": "Closure of the union of the spaces V sub n, from n equals one to infinity",
+    "phenomenaSymbol": "Capital phi, the space of phenomena",
+    "directory": "Essay index",
+    "browse": "View the essay index",
+    "skip": "Skip to works",
+    "back": "Back to cover",
+    "missing": "Page not found",
+    "collageAlt": "A winged statue of Victory emerges from a tilted frame, surrounded by black discs and birds",
+    "chart": "Anime ratings chart",
+    "gallery": "Artwork gallery",
+    "prevImage": "Previous image",
+    "nextImage": "Next image",
+    "rating": "Rating",
+    "anime": "Anime",
+    "unrated": "Unrated",
+    "ninePlus": "9 and above",
+    "intro": [
+      "The starry sky above.",
+      "The moral law within."
+    ],
+    "labels": [
+      "Blue Period",
+      "Essays"
+    ],
+    "about": "I’m Percival, the author of this site. I keep my artwork here and write about images and everyday life.",
+    "relatedNotes": "Related essays"
+  }
+}

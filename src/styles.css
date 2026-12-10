@@ -102,6 +102,10 @@ nav a:hover, .colophon a:hover, .cover-link:hover, .page-footer a:hover { text-d
 .page-footer { padding: 24px 7.3%; }
 .page-footer a { font-size: 12px; }
 .work-detail > img { display: block; width: 100%; height: auto; }
+.article-body img { max-width: 100%; height: auto; }
+.article-body a { color: var(--blue); text-decoration: underline; }
+.related-essays { margin-top: 2rem; }
+.related-essays > span { display: block; margin-bottom: .75rem; font-size: 14px; }
 @media (max-width: 700px) {
   html { scroll-padding-top: 54px; }
   .masthead { min-height: 54px; padding-inline: 5%; }

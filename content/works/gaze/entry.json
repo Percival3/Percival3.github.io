@@ -1,0 +1,17 @@
+{
+  "order": 20,
+  "image": "cover.webp",
+  "notes": [
+    "gaze"
+  ],
+  "zh": {
+    "title": "回望",
+    "medium": "插画",
+    "alt": "黑发少女回眸的网点漫画特写"
+  },
+  "en": {
+    "title": "A Backward Glance",
+    "medium": "Illustration",
+    "alt": "Halftone close-up of a dark-haired girl looking over her shoulder"
+  }
+}

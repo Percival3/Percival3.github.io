@@ -1,0 +1,10 @@
+{
+  "order": 10,
+  "layout": "animation-chart",
+  "zh": {
+    "title": "动画推荐"
+  },
+  "en": {
+    "title": "Anime Recommendations"
+  }
+}

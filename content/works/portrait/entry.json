@@ -1,0 +1,14 @@
+{
+  "order": 30,
+  "image": "cover.png",
+  "zh": {
+    "title": "正面肖像",
+    "medium": "插画",
+    "alt": "黑白网点画中，短发男子正面望向观者，眼睑微垂"
+  },
+  "en": {
+    "title": "Frontal Portrait",
+    "medium": "Illustration",
+    "alt": "A frontal halftone portrait of a dark-haired man with a melancholy gaze"
+  }
+}

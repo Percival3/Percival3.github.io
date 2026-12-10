@@ -1,5 +1,7 @@
 # Prototype Instructions
 
+Run site commands from the repository root. Keep the homepage composition in `src/pages/Home.jsx`, the standalone pages in `src/pages/`, and the editorial collections in the root `content/` directory.
+
 Use Percival as the site name, without a subtitle. Label the essay section 杂谈. The homepage’s right-hand section links and essay titles open standalone pages in new tabs.
 
 Style the homepage essay directory link as an article row with a visible ellipsis and arrow. Use the same Chinese serif typography and cobalt ink for the About introduction and essay links.
@@ -17,6 +19,8 @@ Use a single clickable ↘ inside the cover and keep the written navigation belo
 Use “序” / “Prologue” for the Fig. 01 caption independently of the featured artwork. The cover links directly to /works, where the carousel and list of works form the directory.
 
 Give each work one cover image. Build the carousel and directory from the same works list. Each image and its directory title link to that work’s /works/:id page. Swiping changes the displayed work.
+
+Keep editable works in `content/works/<id>/` and essays in `content/notes/<id>/`. Store bilingual metadata in `entry.json`, prose in `zh.md` and `en.md`, and images with their entry. Associate works with essays by ID. Keep the homepage poster independent of work covers.
 
 Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable prototype-specific design feedback, preferences, or decisions, record them in `AGENTS.md`.
 
