@@ -2,12 +2,11 @@ import React, { useEffect, useRef, useState } from "react";
 import { useLanguage } from "../language";
 import { workPath } from "../paths";
 
-function ArtworkGallery({ linkTarget }) {
+function ArtworkGallery({ current, setCurrent }) {
   const { copy } = useLanguage();
   const track = useRef(null);
   const drag = useRef(null);
   const suppressClick = useRef(false);
-  const [current, setCurrent] = useState(0);
   const slides = copy.entries;
 
   function goTo(index, focus = false) {
@@ -56,7 +55,7 @@ function ArtworkGallery({ linkTarget }) {
     <div className="manga" ref={track} role="region" aria-label={copy.gallery}
       onScroll={event => {
         const element = event.currentTarget;
-        setCurrent(Math.round(element.scrollLeft / element.clientWidth));
+        setCurrent(Math.max(0, Math.min(slides.length - 1, Math.round(element.scrollLeft / element.clientWidth))));
       }}
       onKeyDown={event => {
         if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
@@ -67,8 +66,8 @@ function ArtworkGallery({ linkTarget }) {
       onClickCapture={event => {
         if (suppressClick.current && event.detail > 0) event.preventDefault();
       }}>
-      {slides.map((entry, index) => <a key={entry.id} href={workPath(entry)} target={linkTarget} rel="noopener"
-        tabIndex={index === current ? 0 : -1} aria-label={entry.title} draggable={false}>
+      {slides.map((entry, index) => <a key={entry.id} href={workPath(entry)}
+        data-selected={index === current} tabIndex={index === current ? 0 : -1} aria-label={entry.title} draggable={false}>
         <img src={entry.image} alt={entry.alt} loading="lazy" draggable={false}/>
       </a>)}
     </div>
@@ -79,7 +78,7 @@ function ArtworkGallery({ linkTarget }) {
 
 export function Works({ showDirectory = false }) {
   const { copy } = useLanguage();
-  const linkTarget = showDirectory ? "_blank" : undefined;
+  const [current, setCurrent] = useState(0);
   const title = useRef(null);
   useEffect(() => {
     const heading = title.current;
@@ -91,10 +90,11 @@ export function Works({ showDirectory = false }) {
     return () => observer.disconnect();
   }, []);
   return <section id="works" className="works sheet" aria-labelledby="works-title">
-    <div className="spread"><ArtworkGallery linkTarget={linkTarget}/><h2 ref={title} id="works-title" lang="en"><span>{copy.collection}</span></h2></div>
-    <div className="catalog">{copy.entries.map(entry => <a key={entry.id} href={workPath(entry)} target={linkTarget} rel="noopener">
+    <div className="spread"><ArtworkGallery current={current} setCurrent={setCurrent}/><h2 ref={title} id="works-title" lang="en"><span>{copy.collection}</span></h2></div>
+    <div className="catalog">{copy.entries.map((entry, index) => <a key={entry.id} href={workPath(entry)}
+      aria-current={current === index ? "true" : undefined} style={{ "--row": index }}>
       <span className="medium">{entry.medium}</span><span>{entry.title}</span><span aria-hidden="true">↗</span>
     </a>)}</div>
-    {showDirectory && <div className="works-index-link"><a href="/works" target="_blank" rel="noopener">{copy.workIndex} <span aria-hidden="true">↗</span></a></div>}
+    {showDirectory && <div className="works-index-link"><a href="/works">{copy.workIndex} <span aria-hidden="true">↗</span></a></div>}
   </section>;
 }

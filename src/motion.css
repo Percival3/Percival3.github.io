@@ -1,0 +1,135 @@
+/* A single marker follows the current link as labels and languages change. */
+.masthead nav, .languages { position: relative; }
+.masthead nav::after, .languages::after {
+  content: ""; position: absolute; pointer-events: none; left: 0; bottom: 13px;
+  width: var(--marker-width, 0); transform: translateX(var(--marker-x, 0)); height: 1px; background: currentColor;
+  transition: transform .36s var(--ease), width .36s var(--ease);
+}
+.languages::after { left: 5px; bottom: 5px; width: calc(var(--marker-width, 0px) - 10px); }
+.languages button[aria-pressed="true"] { animation: ink-in .22s var(--ease); }
+.masthead :is(button, a), .gallery button, .cover-link span, .page-footer a, .essay-index,
+.works-index-link a span, .catalog a span:last-child, .note-link span {
+  transition: translate .2s var(--ease), scale .2s var(--ease), color .15s, background-color .15s;
+}
+.colophon a, .page-footer a, .works-index-link a, .essay-index { position: relative; }
+nav a::before, .colophon a::before, .page-footer a::before, .works-index-link a::before, .essay-index::before {
+  content: ""; position: absolute; inset: auto 0 -4px; height: 1px; background: currentColor;
+  transform-origin: left; scale: 0 1; transition: scale .2s var(--ease);
+}
+nav a::before { bottom: 13px; }
+.works-index-link a::before { bottom: 8px; }
+:is(nav, .colophon, .page-footer, .works-index-link) a:is(:hover,:focus-visible,:active)::before,
+.essay-index:is(:hover,:focus-visible,:active)::before { scale: 1; }
+.page-footer a:is(:hover,:focus-visible) { translate: 0 -3px; }
+.essay-index:is(:hover,:focus-visible) { translate: -4px; }
+.cover-link:is(:hover,:focus-visible) span { translate: 5px 5px; }
+.cover-link:active span { translate: 1px 1px; scale: .8; transition-duration: .1s; }
+.masthead :is(a,button):active, .gallery button:active, .colophon a:active, .essay-index:active,
+.page-footer a:active, .works-index-link a:active { scale: .95; transition-duration: .1s; }
+
+/* The links themselves stay in place while the ink moves behind them. */
+.catalog a, .note-link {
+  position: relative; isolation: isolate;
+  transition: color .15s, padding-inline .22s var(--ease);
+}
+.catalog a::before, .note-link::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--blue);
+  clip-path: polygon(-12% 0, -1% 0, -12% 100%, -12% 100%);
+  transition: clip-path .22s var(--ease), background-color .1s;
+}
+:is(.catalog a,.note-link):is(:hover,:focus-visible,:active) {
+  color: white; padding-inline: 12px 19px; outline-color: var(--blue);
+}
+:is(.catalog a,.note-link):is(:hover,:focus-visible,:active)::before {
+  clip-path: polygon(0 0, 112% 0, 100% 100%, 0 100%);
+}
+:is(.catalog a,.note-link,.works-index-link a):is(:hover,:focus-visible,:active) span:last-child { translate: 5px -3px; }
+:is(.catalog a,.note-link):active::before { background-color: #04196f; transition-duration: .09s; }
+.gallery button:is(:hover,:focus-visible) { background: var(--blue); color: white; outline-color: var(--blue); }
+.manga img { transition: scale .55s var(--ease), opacity .45s; }
+.manga a[data-selected="false"] img { scale: 1.07; opacity: .74; }
+.manga a::after {
+  content: ""; pointer-events: none; position: absolute; inset: 0; background: #b9edff4d;
+  clip-path: polygon(0 0, 17% 0, 3% 100%, -14% 100%); translate: -22%;
+}
+@media (hover:hover) {
+  .manga:not([data-dragging]) a:hover img { scale: 1.025; }
+  .manga:not([data-dragging]) a:hover::after { animation: glint .76s var(--ease); }
+  .languages button:hover, .imprint:hover { translate: 0 -2px; }
+}
+.manga a:focus-visible::after { animation: glint .76s var(--ease); }
+.manga:not([data-dragging]) a:active img { scale: 1.01; transition-duration: .1s; }
+
+/* The observation is the origin of the diagram. Reveal the sky, refine
+   the projected grid, then carry the series past the observed point. */
+.home[data-opening] .projection {
+  .agent-point, .extent, .firmament { transform-box: fill-box; transform-origin: center; }
+  .agent-point { animation: locate .46s var(--ease) both; }
+  .draw { animation: plot .7s calc(var(--delay, .23s) * 1.2) var(--ease) both; }
+  .extent { animation: locate .6s .22s var(--ease) both; }
+  .firmament { animation: sky-in .85s .3s var(--ease) both; }
+  .observations { animation: past .78s .22s var(--ease) both; }
+  .forecast { animation: future .64s 1.03s var(--ease) both; }
+  .endpoints { animation: ink-in .36s .56s both; }
+}
+@keyframes locate { from { opacity: 0; scale: .08; } }
+@keyframes plot { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes sky-in { from { clip-path: circle(0 at 50% 100%); } to { clip-path: circle(130% at 50% 100%); } }
+@keyframes past { from { clip-path: inset(-10% 0 -10% 100%) fill-box; } to { clip-path: inset(-10%) fill-box; } }
+@keyframes future { from { clip-path: inset(-10% 100% -10% 0) fill-box; } to { clip-path: inset(-10%) fill-box; } }
+.home[data-opening="playing"] {
+  .brackets { animation: ink-in .5s .82s both; }
+  .side { animation: ink-in .5s 1s both; }
+  .small-intro { animation: rise .48s 1.12s var(--ease) both; }
+  h1 span { animation: letter-in .55s 1.26s var(--ease) both; }
+  h1 span + span { animation-delay: 1.48s; }
+  .tags { animation: rise .44s 1.76s var(--ease) both; }
+  .caption { animation: rise .44s 1.88s var(--ease) both; }
+  .masthead { animation: rise .48s 1.98s var(--ease) both; }
+  .cover-link { animation: rise .42s 2.1s var(--ease) both; }
+  .colophon { animation: ink-in .4s 2.2s both; }
+}
+@keyframes letter-in {
+  from { clip-path: inset(0 100% 0 0); translate: -8% 0; }
+  to { clip-path: inset(-12%); translate: 0; }
+}
+@keyframes ink-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes glint { from { translate: -22%; } to { translate: 125%; } }
+
+/* The outer page turn is driven by the wheel or keyboard. The same staggered
+   entrances run when native touch scrolling brings the next sheet into view. */
+.leaf[data-current="true"] .gallery { animation: reveal .62s var(--ease); }
+.leaf[data-current="true"] .spread h2 { animation: rise .44s .18s var(--ease) backwards; }
+.leaf[data-current="true"] :is(.catalog a, .note-link) {
+  animation: rise .38s calc(.18s + min(6, var(--row)) * .05s) var(--ease) backwards;
+}
+.leaf[data-current="true"] :is(.editorial header, .works-index-link) { animation: rise .43s .23s var(--ease) backwards; }
+.leaf[data-current="true"] .about p { animation: ink-in .38s .34s backwards; }
+.leaf[data-current="true"] .gallery::after {
+  content: ""; pointer-events: none; position: absolute; inset: 0;
+  background: #aaddff52; animation: reflection .68s var(--ease) both;
+}
+.closing .editorial { position: relative; border: 0; }
+.closing .editorial::after {
+  content: ""; height: 1px; background: var(--rule); position: absolute; inset: auto 0 0; transform-origin: left;
+}
+.leaf[data-current="true"] .editorial::after { animation: rule-in .62s var(--ease); }
+@keyframes rule-in { from { scale: 0 1; } }
+@keyframes reveal {
+  from { clip-path: polygon(0 0, 0 0, -24% 100%, 0 100%); }
+  to { clip-path: polygon(0 0, 124% 0, 100% 100%, 0 100%); }
+}
+@keyframes reflection {
+  from { clip-path: polygon(-20% 0, 14% 0, -8% 100%, -36% 100%); }
+  to { clip-path: polygon(130% 0, 142% 0, 115% 100%, 100% 100%); }
+}
+@media (max-width: 540px) {
+  .masthead nav::after, .masthead nav a::before { bottom: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .leaf[data-current="true"] .gallery::after { display: none; }
+  .manga a img { scale: 1 !important; }
+}

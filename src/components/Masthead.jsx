@@ -1,14 +1,28 @@
-import React from "react";
+import React, { useLayoutEffect, useRef } from "react";
 import { useLanguage } from "../language";
 import { sections } from "../paths";
 
 export function Masthead({ current, home = false }) {
   const { language, copy, selectLanguage } = useLanguage();
-  return <header className="masthead">
-    <a className="imprint" href="/#cover" aria-label={copy.name + " " + copy.sections.cover}><b>{copy.name}</b></a>
+  const header = useRef(null);
+  useLayoutEffect(() => {
+    const containers = header.current.querySelectorAll("nav, .languages");
+    const placeMarkers = () => {
+      for (const container of containers) {
+        const target = container.querySelector('[aria-current], [aria-pressed="true"]');
+        container.style.setProperty("--marker-x", (target?.offsetLeft ?? 0) + "px");
+        container.style.setProperty("--marker-width", (target?.offsetWidth ?? 0) + "px");
+      }
+    };
+    placeMarkers();
+    const observer = new ResizeObserver(placeMarkers);
+    containers.forEach(container => observer.observe(container));
+    return () => observer.disconnect();
+  }, [current, language]);
+  return <header className="masthead" ref={header}>
+    <a className="imprint" href={home ? "#cover" : "/#cover"} aria-label={copy.name + " " + copy.sections.cover}><b>{copy.name}</b></a>
     <nav aria-label={copy.nav}>{sections.map(id =>
-      <a key={id} href={id === "cover" ? "/#cover" : "/" + id}
-        target={home && id !== "cover" ? "_blank" : undefined} rel="noopener"
+      <a key={id} href={home ? "#" + id : id === "cover" ? "/#cover" : "/" + id}
         aria-current={current === id ? "location" : undefined}>{copy.sections[id]}</a>
     )}</nav>
     <div className="languages" role="group" aria-label={copy.language}>

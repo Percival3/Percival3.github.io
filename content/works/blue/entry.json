@@ -1,17 +1,17 @@
 {
   "order": 10,
-  "image": "cover.webp",
+  "image": "cover.png",
   "notes": [
     "blue"
   ],
   "zh": {
     "title": "蓝色时期",
     "medium": "拼贴",
-    "alt": "穿出倾斜画框的胜利女神雕像，四周环绕黑色圆盘与飞鸟"
+    "alt": "带翼石膏像从右倾的画框中探出，翅膀后露出一角钴蓝，飞鸟掠向画面右侧"
   },
   "en": {
     "title": "The Blue Period",
     "medium": "Collage",
-    "alt": "A winged statue of Victory emerges from a tilted frame, surrounded by black discs and birds"
+    "alt": "A winged plaster figure leans through a tilted frame. A wedge of cobalt peeks out behind the wing as birds fly to the right."
   }
 }

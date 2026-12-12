@@ -24,7 +24,7 @@
     "skip": "跳至作品",
     "back": "回到封面",
     "missing": "页面未找到",
-    "collageAlt": "穿出倾斜画框的胜利女神雕像，四周环绕黑色圆盘与飞鸟",
+    "coverAlt": "星空下，个体的行动轨迹交汇成群体的走向。实线记录过去，虚线推演未来，逐层展开的网格逼近现象的边界。",
     "chart": "动画推荐评分图",
     "gallery": "作品图集",
     "prevImage": "上一张图",
@@ -35,7 +35,7 @@
     "ninePlus": "9 分及以上",
     "intro": [
       "头顶的星空。",
-      "心中的律令。"
+      "心中的道德律。"
     ],
     "labels": [
       "蓝色时期",
@@ -63,7 +63,7 @@
     "skip": "Skip to works",
     "back": "Back to cover",
     "missing": "Page not found",
-    "collageAlt": "A winged statue of Victory emerges from a tilted frame, surrounded by black discs and birds",
+    "coverAlt": "Beneath a field of stars, individual actions converge into a collective trajectory. Solid lines trace the past, dotted lines suggest possible futures, and a growing mesh approaches the boundary of what we observe.",
     "chart": "Anime ratings chart",
     "gallery": "Artwork gallery",
     "prevImage": "Previous image",

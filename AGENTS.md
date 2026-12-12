@@ -2,11 +2,17 @@
 
 Run site commands from the repository root. Keep the homepage composition in `src/pages/Home.jsx`, the standalone pages in `src/pages/`, and the editorial collections in the root `content/` directory.
 
-Use Percival as the site name, without a subtitle. Label the essay section 杂谈. The homepage’s right-hand section links and essay titles open standalone pages in new tabs.
+Use Percival as the site name, without a subtitle. Label the essay section 杂谈. Keep site navigation in the current tab. On the homepage, the masthead moves between the four section anchors with the page-turn motion. Direct links to directories, works, and essays keep their standalone URLs. Preserve normal browser Back, Forward, and modifier-click behavior.
 
 Style the homepage essay directory link as an article row with a visible ellipsis and arrow. Use the same Chinese serif typography and cobalt ink for the About introduction and essay links.
 
-Default to Chinese on first visit and remember the reader's Chinese or English selection across pages. Localize the editorial text, controls, accessible names, and chart captions. Preserve the masthead, poster lettering and original cover artwork. Generate both languages and screen sizes of the anime chart from the same ratings list.
+Default to Chinese on first visit and remember the reader's Chinese or English selection across pages. Localize the editorial text, controls, accessible names, and chart captions. Preserve the masthead, poster lettering, light grey paper, cobalt ink, and serif typography. Generate both languages and screen sizes of the anime chart from the same ratings list.
+
+Use three vertical homepage screens in order. Give the cover and works one screen each, then combine essays, About, and the footer on the last screen. Keep all four anchors, a fixed masthead, and a fine progress line. A deliberate vertical gesture turns one page in about 650 ms. Allow long content to scroll to its edge first, keep gallery swipes horizontal, and preserve natural scrolling on standalone pages.
+
+The homepage uses an original, flat mathematical SVG in cobalt and paper white. Keep the two-line title legible with a narrow trajectory passing in front of it. The star field and central axis recall the starry sky above and the moral law within. The projected grid refines in stages as a metaphor for growing knowledge of phenomena. Keep the two margin symbols independent and leave convergence an open question. Do not use a portrait on the cover.
+
+Start from a single point of action. Draw the axis, sky and progressively finer grid, then extend solid observations from individual paths into a dashed collective forecast. Play the skippable opening once per tab on a cover landing. Allow about 2.6 seconds and stagger the frame, margin symbols, two title lines, labels, navigation, arrow and final caption so the ending feels unhurried. Keep the resting pages still. Use diagonal wipes, subtle glass reflections, staggered type, and cobalt selection with reversed text. Give focus, touch, and pointer interactions equivalent feedback. Respect reduced motion and leave reading content still.
 
 Run the local server yourself and open the preview in the browser available to this environment. Do not give the user server-start instructions when you can run it.
 
@@ -20,7 +26,7 @@ Use “序” / “Prologue” for the Fig. 01 caption independently of the feat
 
 Give each work one cover image. Build the carousel and directory from the same works list. Each image and its directory title link to that work’s /works/:id page. Swiping changes the displayed work.
 
-Keep editable works in `content/works/<id>/` and essays in `content/notes/<id>/`. Store bilingual metadata in `entry.json`, prose in `zh.md` and `en.md`, and images with their entry. Associate works with essays by ID. Keep the homepage poster independent of work covers.
+Keep editable works in `content/works/<id>/` and essays in `content/notes/<id>/`. Store bilingual metadata in `entry.json`, prose in `zh.md` and `en.md`, and images with their entry. Associate works with essays by ID. Keep the homepage poster independent of work covers. Retain the separate original collage for The Blue Period, its associated essay and both IDs. Keep borrowed artwork and retired homepage illustrations out of published files.
 
 Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable prototype-specific design feedback, preferences, or decisions, record them in `AGENTS.md`.
 

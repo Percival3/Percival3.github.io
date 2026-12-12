@@ -23,4 +23,4 @@
 
 调整评分时修改 `ratings.json` 中的 `score`。新增动画时，将海报放进 `covers/`，在评分表中填写对应的 `cover` 文件名以及中英文片名和版本。中英文的桌面、手机长图共用这份数据。
 
-首页封面原图位于 `public/art/cover-collage.webp`（相对于项目根目录），可独立于《蓝色时期》的作品封面更换。
+首页封面由 `src/components/Projection.jsx` 绘制，开场由 `src/motion.css` 控制。星空、投影网格和行动轨迹独立于作品封面。更改构图时检查两行标题是否清晰，并同步更新 `site.json` 中的双语图片描述。
