@@ -11,20 +11,20 @@
 .works-index-link a span, .catalog a span:last-child, .note-link span {
   transition: translate .2s var(--ease), scale .2s var(--ease), color .15s, background-color .15s;
 }
-.colophon a, .page-footer a, .works-index-link a, .essay-index { position: relative; }
-nav a::before, .colophon a::before, .page-footer a::before, .works-index-link a::before, .essay-index::before {
+.page-footer a, .works-index-link a, .essay-index { position: relative; }
+nav a::before, .page-footer a::before, .works-index-link a::before, .essay-index::before {
   content: ""; position: absolute; inset: auto 0 -4px; height: 1px; background: currentColor;
   transform-origin: left; scale: 0 1; transition: scale .2s var(--ease);
 }
 nav a::before { bottom: 13px; }
 .works-index-link a::before { bottom: 8px; }
-:is(nav, .colophon, .page-footer, .works-index-link) a:is(:hover,:focus-visible,:active)::before,
+:is(nav, .page-footer, .works-index-link) a:is(:hover,:focus-visible,:active)::before,
 .essay-index:is(:hover,:focus-visible,:active)::before { scale: 1; }
 .page-footer a:is(:hover,:focus-visible) { translate: 0 -3px; }
 .essay-index:is(:hover,:focus-visible) { translate: -4px; }
 .cover-link:is(:hover,:focus-visible) span { translate: 5px 5px; }
 .cover-link:active span { translate: 1px 1px; scale: .8; transition-duration: .1s; }
-.masthead :is(a,button):active, .gallery button:active, .colophon a:active, .essay-index:active,
+.masthead :is(a,button):active, .gallery button:active, .essay-index:active,
 .page-footer a:active, .works-index-link a:active { scale: .95; transition-duration: .1s; }
 
 /* The links themselves stay in place while the ink moves behind them. */

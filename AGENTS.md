@@ -2,13 +2,13 @@
 
 Run site commands from the repository root. Keep the homepage composition in `src/pages/Home.jsx`, the standalone pages in `src/pages/`, and the editorial collections in the root `content/` directory.
 
-Use Percival as the site name, without a subtitle. Label the essay section 杂谈. Keep site navigation in the current tab. On the homepage, the masthead moves between the four section anchors with the page-turn motion. Direct links to directories, works, and essays keep their standalone URLs. Preserve normal browser Back, Forward, and modifier-click behavior.
+Use Percival as the site name, without a subtitle. Label the essay section 杂谈. Keep site navigation in the current tab. On every page, the masthead links Works, Essays, and About directly to `/works`, `/notes`, and `/about`. Cover and the site name return to the homepage cover. Keep homepage scrolling and its four anchors independent of these standalone routes. Preserve normal browser Back, Forward, and modifier-click behavior.
 
 Style the homepage essay directory link as an article row with a visible ellipsis and arrow. Use the same Chinese serif typography and cobalt ink for the About introduction and essay links.
 
 Default to Chinese on first visit and remember the reader's Chinese or English selection across pages. Localize the editorial text, controls, accessible names, and chart captions. Preserve the masthead, poster lettering, light grey paper, cobalt ink, and serif typography. Generate both languages and screen sizes of the anime chart from the same ratings list.
 
-Use three vertical homepage screens in order. Give the cover and works one screen each, then combine essays, About, and the footer on the last screen. Keep all four anchors, a fixed masthead, and a fine progress line. A deliberate vertical gesture turns one page in about 650 ms. Allow long content to scroll to its edge first, keep gallery swipes horizontal, and preserve natural scrolling on standalone pages.
+Use three vertical homepage screens in order. Give the cover and works one screen each, then combine essays, About, and the footer on the last screen. Keep only the right-aligned return-to-cover link in the footer. Keep all four anchors, a fixed masthead, and a fine progress line. A deliberate vertical gesture turns one page in about 650 ms. Allow long content to scroll to its edge first, keep gallery swipes horizontal, and preserve natural scrolling on standalone pages.
 
 The homepage uses an original, flat mathematical SVG in cobalt and paper white. Keep the two-line title legible with a narrow trajectory passing in front of it. The star field and central axis recall the starry sky above and the moral law within. The projected grid refines in stages as a metaphor for growing knowledge of phenomena. Keep the two margin symbols independent and leave convergence an open question. Do not use a portrait on the cover.
 
@@ -20,7 +20,7 @@ Set the Latin cover title on two lines, “COGITO” and “ERGO SUM”. Use “
 
 Set the closure of the union of Vₙ (n = 1 to infinity) in the left cover margin and Φ in the right margin, as independent symbols in both languages.
 
-Use a single clickable ↘ inside the cover and keep the written navigation below it. Open the works section directly with the artwork.
+Use a single clickable ↘ inside the cover. Keep only the left-aligned Fig. 01 caption below the cover, with no extra works link on the right. Open the works section directly with the artwork.
 
 Use “序” / “Prologue” for the Fig. 01 caption independently of the featured artwork. The cover links directly to /works, where the carousel and list of works form the directory.
 

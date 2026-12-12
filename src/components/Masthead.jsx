@@ -4,6 +4,7 @@ import { sections } from "../paths";
 
 export function Masthead({ current, home = false }) {
   const { language, copy, selectLanguage } = useLanguage();
+  const coverHref = home ? "#cover" : "/#cover";
   const header = useRef(null);
   useLayoutEffect(() => {
     const containers = header.current.querySelectorAll("nav, .languages");
@@ -20,9 +21,9 @@ export function Masthead({ current, home = false }) {
     return () => observer.disconnect();
   }, [current, language]);
   return <header className="masthead" ref={header}>
-    <a className="imprint" href={home ? "#cover" : "/#cover"} aria-label={copy.name + " " + copy.sections.cover}><b>{copy.name}</b></a>
+    <a className="imprint" href={coverHref} aria-label={copy.name + " " + copy.sections.cover}><b>{copy.name}</b></a>
     <nav aria-label={copy.nav}>{sections.map(id =>
-      <a key={id} href={home ? "#" + id : id === "cover" ? "/#cover" : "/" + id}
+      <a key={id} href={id === "cover" ? coverHref : "/" + id}
         aria-current={current === id ? "location" : undefined}>{copy.sections[id]}</a>
     )}</nav>
     <div className="languages" role="group" aria-label={copy.language}>

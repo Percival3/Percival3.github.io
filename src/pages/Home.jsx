@@ -72,7 +72,7 @@ function Cover() {
       <a className="cover-link" href="/works" aria-label={copy.workIndex}><span aria-hidden="true">↘</span></a>
       <span className="caption">Vol. 01<br/>{copy.name}</span>
     </div>
-    <div className="colophon"><span><em>Fig. 01</em>　 {copy.prologue}</span><a href="/works">{copy.turn}　↗</a></div>
+    <div className="colophon"><span><em>Fig. 01</em>　 {copy.prologue}</span></div>
   </section>;
 }
 
@@ -249,7 +249,7 @@ export function Home() {
         <div className="closing">
           <Notes showDirectory/>
           <About/>
-          <footer className="page-footer"><i>{copy.name}</i><a href="#cover">{copy.back} ↑</a></footer>
+          <footer className="page-footer"><a href="#cover">{copy.back} ↑</a></footer>
         </div>
       </Leaf>
     </main>
